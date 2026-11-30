@@ -193,6 +193,12 @@ main {
   margin-top: 1.25rem;
 }
 
+/* Space below the Email and Office lines (between them and the next line) */
+.contact,
+.office {
+  margin-bottom: 0.35rem;
+}
+
 section {
   scroll-margin-top: 1.5rem;
 }
